@@ -11,7 +11,7 @@ background-color: springgreen;
     </head>
     <body>
 	<h1>Testing logs for Java</h1>
-	<p>Running at Sun Nov 29 09:08:17 PM EST 2026</p>
+	<p>Running at Mon Nov 30 01:08:00 AM EST 2026</p>
   <div id="summaryarray1d.java" class="success">
     <h2><a href="java_testing_logs.html#javalogarray1d.java">Test array1d.java</a> </h2>
     <p>
@@ -822,12 +822,12 @@ background-color: springgreen;
       </ul>
     </p>
   </div>
-  <div id="summarywikidata_actor_snippet.java" class="failure">
+  <div id="summarywikidata_actor_snippet.java" class="success">
     <h2><a href="java_testing_logs.html#javalogwikidata_actor_snippet.java">Test wikidata_actor_snippet.java</a> </h2>
     <p>
       <ul>
         <li> Build Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-buildtest">success</a></li>
-        <li> Run Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-runtest">error</a></li>
+        <li> Run Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-runtest">success</a></li>
       </ul>
     </p>
   </div>
@@ -1325,10 +1325,10 @@ first 10 elevations:
 <div class="success">
 <h3 id="javalogeq_snippet.java-runtest">Run Test for test eq_snippet.java</h3>
 <pre><code>Earthquake 0:
-	Magnitude:1.08
-	Date:Nov 29 2026  20:41:11.290 EST
-	Location: 6 km N of Lake Henshaw, CA
-	Lat/Long:33.29833,-116.76667
+	Magnitude:2.9
+	Date:Nov 30 2026  00:45:46.894 EST
+	Location: 111 km SE of Akhiok, Alaska
+	Lat/Long:56.141,-153.082
 </code></pre>
 </div>
     
@@ -1344,15 +1344,15 @@ first 10 elevations:
 <div class="success">
 <h3 id="javalogeq_test.java-runtest">Run Test for test eq_test.java</h3>
 <pre><code>Earthquake 0:
-	Magnitude:1.08
-	Date:Nov 29 2026  20:41:11.290 EST
-	Location: 6 km N of Lake Henshaw, CA
-	Lat/Long:33.29833,-116.76667
+	Magnitude:2.9
+	Date:Nov 30 2026  00:45:46.894 EST
+	Location: 111 km SE of Akhiok, Alaska
+	Lat/Long:56.141,-153.082
 Earthquake 0:
-	Magnitude:0.99
-	Date:Jan 20 2026  09:05:25.470 EST
-	Location: 18 km NNE of Indio, CA
-	Lat/Long:33.8823333333333,-116.171
+	Magnitude:1.25
+	Date:Jan 20 2026  14:34:20.370 EST
+	Location: 18 km N of Indio, CA
+	Lat/Long:33.879,-116.194
 </code></pre>
 </div>
     
@@ -1409,10 +1409,10 @@ Shutting down ...
 </div>
 <div class="success">
 <h3 id="javaloggame_snippet.java-runtest">Run Test for test game_snippet.java</h3>
-<pre><code>Burnout
-Wireless
-7.0
-[Racing]
+<pre><code>Point Blank 2
+PlayStation
+8.5
+[Shooter]
 </code></pre>
 </div>
     
@@ -1685,8 +1685,8 @@ Printing the first 300 characters of the book
 </div>
 <div class="success">
 <h3 id="javalogimdb_snippet.java-runtest">Run Test for test imdb_snippet.java</h3>
-<pre><code>Charlene_Grimsley
-Being_John_Malkovich_(1999)
+<pre><code>Clark_Gable
+One_Minute_to_Play_(1926)
 </code></pre>
 </div>
     
@@ -2410,11 +2410,11 @@ Same with huskies, arctic foxes, etc. who might get wet, covered in snow, etc.
 </div>
 <div class="success">
 <h3 id="javalogshakespeare_snippet.java-runtest">Run Test for test shakespeare_snippet.java</h3>
-<pre><code>Sonnet 137
+<pre><code>Sonnet 31
 poem
-Thou blind fool Love, what dost thou to mine eyes,
- That they behold and see not what they see?
- The...
+Thy bosom is endeared with all hearts,
+ Which I by lacking have supposed dead,
+ And there reigns lov...
 </code></pre>
 </div>
     
@@ -3478,13 +3478,22 @@ http://assignments.bridgesuncc.org/assignments/2089/bridges_testing
 <pre><code>Compiling test wikidata_actor_snippet.java
 </code></pre>
 </div>
-<div class="failure">
+<div class="success">
 <h3 id="javalogwikidata_actor_snippet.java-runtest">Run Test for test wikidata_actor_snippet.java</h3>
-<pre><code>Exception in thread &quot;main&quot; java.io.IOException: Malformed JSON: Not from wikidata?
-	at bridges.connect.DataSource.populateWikidataActorMovie(DataSource.java:1630)
-	at bridges.connect.DataSource.getWikidataActorMovie(DataSource.java:1558)
-	at wikidata_actor_snippet.main(wikidata_actor_snippet.java:30)
-could not run test wikidata_actor_snippet.java
+<pre><code>Data Records in 1955: 5430
+
+Actor-Movie Data:
+	Movie: Q237116 &quot;Marty&quot;
+	Actor: Q421707 &quot;Jerry Orbach&quot;
+
+Actor-Movie Data:
+	Movie: Q237116 &quot;Marty&quot;
+	Actor: Q1368948 &quot;Glenn Strange&quot;
+
+Actor-Movie Data:
+	Movie: Q237116 &quot;Marty&quot;
+	Actor: Q1374412 &quot;Joe Mantell&quot;
+
 </code></pre>
 </div>
     

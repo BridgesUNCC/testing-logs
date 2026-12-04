@@ -11,7 +11,7 @@ background-color: springgreen;
     </head>
     <body>
 	<h1>Testing logs for Java</h1>
-	<p>Running at Fri Dec  4 05:07:51 AM EST 2026</p>
+	<p>Running at Fri Dec  4 09:08:18 AM EST 2026</p>
   <div id="summaryarray1d.java" class="success">
     <h2><a href="java_testing_logs.html#javalogarray1d.java">Test array1d.java</a> </h2>
     <p>
@@ -822,12 +822,12 @@ background-color: springgreen;
       </ul>
     </p>
   </div>
-  <div id="summarywikidata_actor_snippet.java" class="success">
+  <div id="summarywikidata_actor_snippet.java" class="failure">
     <h2><a href="java_testing_logs.html#javalogwikidata_actor_snippet.java">Test wikidata_actor_snippet.java</a> </h2>
     <p>
       <ul>
         <li> Build Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-buildtest">success</a></li>
-        <li> Run Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-runtest">success</a></li>
+        <li> Run Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-runtest">error</a></li>
       </ul>
     </p>
   </div>
@@ -1325,10 +1325,10 @@ first 10 elevations:
 <div class="success">
 <h3 id="javalogeq_snippet.java-runtest">Run Test for test eq_snippet.java</h3>
 <pre><code>Earthquake 0:
-	Magnitude:1.9
-	Date:Dec 04 2026  04:50:58.745 EST
-	Location: 30 km NE of Paxson, Alaska
-	Lat/Long:63.312,-145.253
+	Magnitude:1.94
+	Date:Dec 04 2026  08:37:49.540 EST
+	Location: 15 km SSW of Volcano, Hawaii
+	Lat/Long:19.3129997253418,-155.29833984375
 </code></pre>
 </div>
     
@@ -1344,15 +1344,15 @@ first 10 elevations:
 <div class="success">
 <h3 id="javalogeq_test.java-runtest">Run Test for test eq_test.java</h3>
 <pre><code>Earthquake 0:
-	Magnitude:1.9
-	Date:Dec 04 2026  04:50:58.745 EST
-	Location: 30 km NE of Paxson, Alaska
-	Lat/Long:63.312,-145.253
+	Magnitude:1.94
+	Date:Dec 04 2026  08:37:49.540 EST
+	Location: 15 km SSW of Volcano, Hawaii
+	Lat/Long:19.3129997253418,-155.29833984375
 Earthquake 0:
-	Magnitude:2.8
-	Date:Jan 23 2026  13:00:08.583 EST
-	Location: 63 km SW of Nanwalek, Alaska
-	Lat/Long:58.911,-152.623
+	Magnitude:1.59
+	Date:Jan 23 2026  16:20:05.280 EST
+	Location: 14 km N of Pittsburg, CA
+	Lat/Long:38.1539993286133,-121.891830444336
 </code></pre>
 </div>
     
@@ -1409,10 +1409,10 @@ Shutting down ...
 </div>
 <div class="success">
 <h3 id="javaloggame_snippet.java-runtest">Run Test for test game_snippet.java</h3>
-<pre><code>Space Station Silicon Valley
-Nintendo 64
-9.5
-[Platformer]
+<pre><code>Armored Core V
+PlayStation 3
+7.5
+[Simulation]
 </code></pre>
 </div>
     
@@ -1685,8 +1685,8 @@ Printing the first 300 characters of the book
 </div>
 <div class="success">
 <h3 id="javalogimdb_snippet.java-runtest">Run Test for test imdb_snippet.java</h3>
-<pre><code>Cate_Blanchett
-Coffee_and_Cigarettes_(2003)
+<pre><code>Christina_Ricci
+Addams_Family_Values_(1993)
 </code></pre>
 </div>
     
@@ -2410,11 +2410,11 @@ Same with huskies, arctic foxes, etc. who might get wet, covered in snow, etc.
 </div>
 <div class="success">
 <h3 id="javalogshakespeare_snippet.java-runtest">Run Test for test shakespeare_snippet.java</h3>
-<pre><code>Sonnet 7
+<pre><code>Sonnet 91
 poem
-Lo in the orient when the gracious light
- Lifts up his burning head, each under eye
- Doth homage to ...
+Some glory in their birth, some in their skill,
+ Some in their wealth, some in their body's force,
+ ...
 </code></pre>
 </div>
     
@@ -3478,22 +3478,18 @@ http://assignments.bridgesuncc.org/assignments/2089/bridges_testing
 <pre><code>Compiling test wikidata_actor_snippet.java
 </code></pre>
 </div>
-<div class="success">
+<div class="failure">
 <h3 id="javalogwikidata_actor_snippet.java-runtest">Run Test for test wikidata_actor_snippet.java</h3>
-<pre><code>Data Records in 1955: 5407
+<pre><code>Data Records in 1955: 0
 
-Actor-Movie Data:
-	Movie: Q710850 &quot;The Dam Busters&quot;
-	Actor: Q55683034 &quot;Stanley van Beers&quot;
-
-Actor-Movie Data:
-	Movie: Q710850 &quot;The Dam Busters&quot;
-	Actor: Q96282753 &quot;Hugh Moxey&quot;
-
-Actor-Movie Data:
-	Movie: Q710850 &quot;The Dam Busters&quot;
-	Actor: Q100741986 &quot;John Fraser&quot;
-
+Exception in thread &quot;main&quot; java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at wikidata_actor_snippet.main(wikidata_actor_snippet.java:37)
+could not run test wikidata_actor_snippet.java
 </code></pre>
 </div>
     

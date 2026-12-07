@@ -11,7 +11,7 @@ background-color: springgreen;
     </head>
     <body>
 	<h1>Testing logs for Java</h1>
-	<p>Running at Sun Dec  6 09:05:21 PM EST 2026</p>
+	<p>Running at Mon Dec  7 01:06:48 AM EST 2026</p>
   <div id="summaryarray1d.java" class="success">
     <h2><a href="java_testing_logs.html#javalogarray1d.java">Test array1d.java</a> </h2>
     <p>
@@ -822,12 +822,12 @@ background-color: springgreen;
       </ul>
     </p>
   </div>
-  <div id="summarywikidata_actor_snippet.java" class="success">
+  <div id="summarywikidata_actor_snippet.java" class="failure">
     <h2><a href="java_testing_logs.html#javalogwikidata_actor_snippet.java">Test wikidata_actor_snippet.java</a> </h2>
     <p>
       <ul>
         <li> Build Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-buildtest">success</a></li>
-        <li> Run Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-runtest">success</a></li>
+        <li> Run Test : <a href="java_testing_logs.html#javalogwikidata_actor_snippet.java-runtest">error</a></li>
       </ul>
     </p>
   </div>
@@ -1325,10 +1325,10 @@ first 10 elevations:
 <div class="success">
 <h3 id="javalogeq_snippet.java-runtest">Run Test for test eq_snippet.java</h3>
 <pre><code>Earthquake 0:
-	Magnitude:0.95
-	Date:Dec 06 2026  20:35:52.380 EST
-	Location: 4 km WSW of Anza, CA
-	Lat/Long:33.53683,-116.70633
+	Magnitude:1.6
+	Date:Dec 07 2026  00:49:46.431 EST
+	Location: 30 km WSW of Ferry, Alaska
+	Lat/Long:63.963,-149.732
 </code></pre>
 </div>
     
@@ -1344,15 +1344,15 @@ first 10 elevations:
 <div class="success">
 <h3 id="javalogeq_test.java-runtest">Run Test for test eq_test.java</h3>
 <pre><code>Earthquake 0:
-	Magnitude:0.95
-	Date:Dec 06 2026  20:35:52.380 EST
-	Location: 4 km WSW of Anza, CA
-	Lat/Long:33.53683,-116.70633
+	Magnitude:1.6
+	Date:Dec 07 2026  00:49:46.431 EST
+	Location: 30 km WSW of Ferry, Alaska
+	Lat/Long:63.963,-149.732
 Earthquake 0:
-	Magnitude:1.4
-	Date:Jan 26 2026  09:23:16.407 EST
-	Location: 40 km NNW of Valdez, Alaska
-	Lat/Long:61.457,-146.692
+	Magnitude:1.28
+	Date:Jan 26 2026  12:59:41.510 EST
+	Location: 26 km WSW of Maricopa, CA
+	Lat/Long:34.9396666666667,-119.641666666667
 </code></pre>
 </div>
     
@@ -1409,10 +1409,10 @@ Shutting down ...
 </div>
 <div class="success">
 <h3 id="javaloggame_snippet.java-runtest">Run Test for test game_snippet.java</h3>
-<pre><code>Nexuiz
-Xbox 360
-8.0
-[Shooter]
+<pre><code>Dropship
+iPhone
+8.2
+[Action]
 </code></pre>
 </div>
     
@@ -1685,8 +1685,8 @@ Printing the first 300 characters of the book
 </div>
 <div class="success">
 <h3 id="javalogimdb_snippet.java-runtest">Run Test for test imdb_snippet.java</h3>
-<pre><code>Leonard_Nimoy
-Queen_for_a_Day_(1951)
+<pre><code>Christopher_Lee_(I)
+Julius_Caesar_(1970)
 </code></pre>
 </div>
     
@@ -2410,11 +2410,11 @@ Same with huskies, arctic foxes, etc. who might get wet, covered in snow, etc.
 </div>
 <div class="success">
 <h3 id="javalogshakespeare_snippet.java-runtest">Run Test for test shakespeare_snippet.java</h3>
-<pre><code>Sonnet 152
+<pre><code>Sonnet 119
 poem
-In loving thee thou know'st I am forsworn,
- But thou art twice forsworn to me love swearing,
- In act...
+What potions have I drunk of Siren tears
+ Distilled from limbecks foul as hell within,
+ Applying fea...
 </code></pre>
 </div>
     
@@ -3478,22 +3478,13 @@ http://assignments.bridgesuncc.org/assignments/2089/bridges_testing
 <pre><code>Compiling test wikidata_actor_snippet.java
 </code></pre>
 </div>
-<div class="success">
+<div class="failure">
 <h3 id="javalogwikidata_actor_snippet.java-runtest">Run Test for test wikidata_actor_snippet.java</h3>
-<pre><code>Data Records in 1955: 5407
-
-Actor-Movie Data:
-	Movie: Q331017 &quot;To Catch a Thief&quot;
-	Actor: Q3925 &quot;Grace Kelly&quot;
-
-Actor-Movie Data:
-	Movie: Q331017 &quot;To Catch a Thief&quot;
-	Actor: Q7374 &quot;Alfred Hitchcock&quot;
-
-Actor-Movie Data:
-	Movie: Q331017 &quot;To Catch a Thief&quot;
-	Actor: Q83410 &quot;Cary Grant&quot;
-
+<pre><code>Exception in thread &quot;main&quot; java.io.IOException: Malformed JSON: Not from wikidata?
+	at bridges.connect.DataSource.populateWikidataActorMovie(DataSource.java:1630)
+	at bridges.connect.DataSource.getWikidataActorMovie(DataSource.java:1558)
+	at wikidata_actor_snippet.main(wikidata_actor_snippet.java:30)
+could not run test wikidata_actor_snippet.java
 </code></pre>
 </div>
     
